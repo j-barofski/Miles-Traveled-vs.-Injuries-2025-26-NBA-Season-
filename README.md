@@ -12,4 +12,12 @@ I made sure to check that everything was correct and clean up any errors. Specif
 - NBA Injured List Player Tracker (Timeline) (https://www.spotrac.com/nba/injured/_/year/2025/team/atl/scope/cumulative/view/player)
 - NBA Injured List Player Tracker (Table) (https://www.spotrac.com/nba/injured/_/year/2025/team/tor/scope/cumulative/view/player)
 
+## So do NBA teams that travel the most have a higher number of injuries than the rest?
+Well, based off the 2025/26 NBA season only, there is little to suggest that the number of miles a team travels equals more injuries.
+Unfortunately, it seems that providing sure evidence of this would require more data from other NBA seasons that I do not have. 
+If you research, you will find that traveling more wears down the body, making it more susceptible to injuries. 
+However, in the NBA there are so many other factors that can cause injuries. This makes it difficult to find a relationship between the two. 
+By using the Pearson Correlation Coefficient, we get r = -0.07. This is a weak relationship as strong relationships require r to be close
+to -1 or 1, the range of the PCC. Here the relationship is actually negative which means that if one variable increases then the other decreases.
 ![Miles Traveled](tableau-sheets/milestraveled.png)
+![PCC](totalmilecorr_sql.png)
