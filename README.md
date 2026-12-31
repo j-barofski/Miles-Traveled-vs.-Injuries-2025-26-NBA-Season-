@@ -20,4 +20,4 @@ However, in the NBA there are so many other factors that can cause injuries. Thi
 By using the Pearson Correlation Coefficient, we get r = -0.07. This is a weak relationship as strong relationships require r to be close
 to -1 or 1, the range of the PCC. Here the relationship is actually negative which means that if one variable increases then the other decreases.
 ![Miles Traveled](tableau-sheets/milestraveled.png)
-![PCC](totalmilecorr_sql.png)
+![PCC](sql-query/totalmilecorr_sql.png)
