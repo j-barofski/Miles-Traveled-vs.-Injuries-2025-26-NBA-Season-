@@ -21,3 +21,8 @@ By using the Pearson Correlation Coefficient, we get r = -0.07. This is a weak r
 to -1 or 1, the range of the PCC. Here the relationship is actually negative which means that if one variable increases then the other decreases.
 ![Miles Traveled](tableau-sheets/milestraveled.png)
 ![PCC](sql-query/totalmilecorr_sql.png)
+
+## What about time zone changes and the number of road trips?
+Both of these did not provide enough evidence either. 
+![Time Zones](tableau-sheets/timezones.png)
+![Road Trips](tableau-sheets/roadtrips.png)
