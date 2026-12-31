@@ -26,3 +26,25 @@ to -1 or 1, the range of the PCC. Here the relationship is actually negative whi
 Both of these did not provide enough evidence either. 
 ![Time Zones](tableau-sheets/timezones.png)
 ![Road Trips](tableau-sheets/roadtrips.png)
+
+## Let explore the NBA injuries data more
+The most common injuries are ankle and knee.
+![Total Injuries By Type](tableau-sheets/totalinjuriesbytype.png)
+
+## Monthly Injury Totals
+You can find the most injuries in March. This is after the all-star break in February. After March, there is a sharp decrease in injuries.
+Likely due to teams being cautious as the regular season ends. 
+![Monthly number of injuries](tableau-sheets/monthlynumberofinjuries.png)
+
+## Monthly Ankle and Knee Injuries
+When tracking the monthly total of ankle and knee injuries, we see the total peaks in January. 
+The all-star break is definitely needed at this point as we can see the wear and tear effects of the NBA season.
+![Monthly ankle and knee injuries](tableau-sheets/monthlyanklekneeinjuries.png)
+
+## RECAP
+There does not appear to be enough data to confidently prove that teams who travel more in the NBA get injured more often.
+In 2025, the NBA season did not show any evidence of this theory. Neither did the number of time zone change or road trips.
+Some interesting injuries information is that the ankle and knee injuries make up by the far the most number of injuries. 
+The count rapidly increases after the first month, dips when the all-star break month comes up and peaks the highest right after.
+The least injured months are the first and last. 
+Overall, it was fun putting this project all together, but it was a little disappointing not being able to prove anything. 
